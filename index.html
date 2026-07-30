@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🏡 Open House</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#F8F5F0;
+color:#333;
+overflow-x:hidden;
+}
+
+.hero{
+
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:40px;
+text-align:center;
+
+background:
+linear-gradient(rgba(248,245,240,.75),rgba(248,245,240,.9)),
+url("https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1800&q=80");
+
+background-size:cover;
+background-position:center;
+}
+
+.card{
+
+max-width:900px;
+background:white;
+padding:60px;
+border-radius:30px;
+box-shadow:0 20px 60px rgba(0,0,0,.08);
+
+animation:fade 1.3s;
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+h1{
+
+font-size:58px;
+color:#5B4A42;
+margin-bottom:10px;
+
+}
+
+h2{
+
+margin-top:50px;
+margin-bottom:20px;
+color:#5B4A42;
+
+}
+
+.subtitle{
+
+font-size:22px;
+color:#666;
+margin-bottom:30px;
+
+}
+
+.info{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin:40px 0;
+
+}
+
+.box{
+
+background:#FAF7F2;
+padding:25px;
+border-radius:20px;
+
+}
+
+.box h3{
+
+margin-bottom:10px;
+color:#8B6F5C;
+
+}
+
+.btn{
+
+display:inline-block;
+margin-top:20px;
+padding:16px 35px;
+background:#8B6F5C;
+color:white;
+border-radius:100px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:translateY(-3px);
+background:#6d5647;
+
+}
+
+.gifts{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:18px;
+margin-top:30px;
+
+}
+
+.gift{
+
+background:#fff;
+padding:18px;
+border-radius:18px;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+transition:.25s;
+
+}
+
+.gift:hover{
+
+transform:translateY(-6px);
+
+}
+
+.done{
+
+text-decoration:line-through;
+opacity:.45;
+
+}
+
+footer{
+
+text-align:center;
+padding:70px 20px;
+font-size:18px;
+
+}
+
+.heart{
+
+font-size:40px;
+margin-bottom:15px;
+
+}
+
+@media(max-width:700px){
+
+.card{
+
+padding:35px 25px;
+
+}
+
+h1{
+
+font-size:42px;
+
+}
+
+.subtitle{
+
+font-size:18px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="card">
+
+<h1>🏡 Open House</h1>
+
+<p class="subtitle">
+¡Nuestra casita ya tiene las puertas abiertas! ✨
+</p>
+
+<p>
+Nos haría muchísima ilusión compartir este momento contigo.
+Ven a pasar una linda tarde, conversar, picar algo rico y celebrar este nuevo comienzo.
+</p>
+
+<div class="info">
+
+<div class="box">
+
+<h3>📅 Fecha</h3>
+
+<p><strong>Domingo 09</strong></p>
+
+</div>
+
+<div class="box">
+
+<h3>🕒 Hora</h3>
+
+<p><strong>3:00 PM</strong></p>
+
+</div>
+
+<div class="box">
+
+<h3>📍 Lugar</h3>
+
+<p>
+Calle Túpac Amaru 112<br>
+Depa 101<br>
+Miraflores
+</p>
+
+</div>
+
+</div>
+
+<a
+class="btn"
+target="_blank"
+href="https://maps.google.com/?q=Calle+Tupac+Amaru+112+Miraflores+Peru">
+Ver ubicación 📍
+</a>
+
+<h2>💝 Si deseas llevar un regalito...</h2>
+
+<p>
+Lo más importante es tu compañía ❤️.
+Pero si quieres ayudarnos a equipar nuestro nuevo hogar, aquí te dejamos algunas ideas.
+</p>
+
+<div class="gifts">
+
+<div class="gift">🥩 Tabla de picar</div>
+<div class="gift">🍝 Colador de fideos</div>
+<div class="gift">🍽️ Azafates</div>
+<div class="gift">🍲 Cacerolas de loza</div>
+<div class="gift">🧀 Rallador</div>
+<div class="gift">🍎 Frutero</div>
+<div class="gift">🍴 Set de cucharones de silicona (negro)</div>
+<div class="gift">🧈 Mantequillera</div>
+<div class="gift">🥛 Set de vasos</div>
+<div class="gift">🍶 Jarras de vidrio</div>
+<div class="gift">☕ Azucarera</div>
+<div class="gift">🍽️ Set de vajilla</div>
+<div class="gift">🍴 Set de cubiertos</div>
+
+<div class="gift done">☕ Juego de tazas de té (¡Ya lo tenemos!)</div>
+
+<div class="gift">🥡 Táperes de vidrio (medianos o grandes)</div>
+<div class="gift">🍽️ Individuales</div>
+<div class="gift">🥣 Bowls de acero inoxidable</div>
+<div class="gift">❄️ Organizadores para refrigeradora</div>
+<div class="gift">🍳 Sartén tipo wok</div>
+<div class="gift">🍳 Sartén grande</div>
+<div class="gift">🧊 Hieleras para refrigeradora</div>
+<div class="gift">🧺 Secadores</div>
+<div class="gift">🗑️ Tacho de basura</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="heart">🤍</div>
+
+<h2>Tu presencia será el mejor regalo.</h2>
+
+<p>
+¡Te esperamos para compartir una tarde especial llena de risas, buena compañía y muchos buenos momentos!
+</p>
+
+</footer>
+
+</body>
+
+</html>
